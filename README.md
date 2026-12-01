@@ -1,5 +1,6 @@
 # Fuel Management — Web Client
 
+[![CI](https://github.com/sagarworlds/FuelManagementAngular/actions/workflows/ci.yml/badge.svg)](https://github.com/sagarworlds/FuelManagementAngular/actions/workflows/ci.yml)
 [![Angular](https://img.shields.io/badge/Angular-22.2-DD0031?logo=angular&logoColor=white)](https://angular.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-4.6-7952B3?logo=bootstrap&logoColor=white)](https://getbootstrap.com/docs/4.6/)
@@ -88,6 +89,7 @@ When the app and the API are served from different origins, the API must list th
 ## Application structure
 
 ```text
+.github/workflows/ci.yml    CI: lint, test and build on every pull request
 src/
 ├── app/
 │   ├── account/            AccountService, Register and Change password pages
@@ -137,6 +139,8 @@ npm test -- --watch=false   # unit tests
 npm run lint                # ESLint
 npm run build               # production build, which also type-checks templates
 ```
+
+**Continuous integration:** GitHub Actions (`.github/workflows/ci.yml`) runs these three checks on Node 24 for every pull request and every push to `master`.
 
 ## Building and deploying
 
